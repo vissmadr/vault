@@ -12,3 +12,7 @@ context:
 Bukhu Ganburged - Mother and Father
 Marlen Tjøsvoll - Bang bang
 Eline Roa Gran - Jealousy, jealousy
+Jonathan Roy - Keeping Me Alive
+Judah Kelly - Tennessee Whiskey
+Sussu Erkinheimo - It Hurts to Say Goodbye
+Lavrans Svendsen - Stay

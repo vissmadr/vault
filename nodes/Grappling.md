@@ -18,6 +18,7 @@ Martial arts that focus on wrestling, ground fighting, control, and submission h
 **Danaher - Ageless Bottom Game Nogi**: `v2 38:50`
 **Danaher - New Wave Nogi Half Guard**: `null`
 **Gordon - Systematically Attacking From Half Guard**: `null`
+**Glick - Half Guard Mastery**: `v2 00:00`
 
 Knee cut: https://www.youtube.com/watch?v=QdsUyO36Kag
 

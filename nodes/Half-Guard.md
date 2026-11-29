@@ -92,3 +92,19 @@ Always be aware where the head of the opponent is.
 **Shoulder Defense**: Move the head of the opponent away from your top shoulder.
 . This negates his ability to flatten you without an underhook.
 . Moving the head of the opponent to the side frees up your top shoulder and also opens up potential attack angles.
+
+## Essential Skills
+
+Essential skills to make half-guard work.
+
+### Lower Leg Shift
+
+### Knee Lever
+
+### Shelfing the Leg
+
+## Entries to the Half-Guard
+
+### Pin Escapes
+
+### Guard Position

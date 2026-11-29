@@ -16,3 +16,5 @@ Jonathan Roy - Keeping Me Alive
 Judah Kelly - Tennessee Whiskey
 Sussu Erkinheimo - It Hurts to Say Goodbye
 Lavrans Svendsen - Stay
+Natalie Beisland & Ingeborg Ruud - Young And Beautiful
+Ingeborg Ruud - The Greatest

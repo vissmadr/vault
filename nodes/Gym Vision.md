@@ -147,3 +147,7 @@ Discussing individuals and their goals and progress.
 ## Coffee Machine
 
 ## Training Parent+Child package
+
+## Second Home Feeling
+
+## Sweat and Non-Sweat Groups

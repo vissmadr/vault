@@ -26,6 +26,8 @@ Turtle: https://www.youtube.com/watch?v=a8WoCByT9cA
 
 ## Practice
 
+[ ] Leg shelf from dogfight.
+
 ## Ideas
 
 Half-guard is both the problem and the answer.

@@ -18,3 +18,8 @@ Sussu Erkinheimo - It Hurts to Say Goodbye
 Lavrans Svendsen - Stay
 Natalie Beisland & Ingeborg Ruud - Young And Beautiful
 Ingeborg Ruud - The Greatest
+Sam Tucker - Reckoning Song
+Nico Santos - Play With Fire
+Andreas Kümmert - Rocketman
+Jason Jones - Pillowtalk
+Sam Perry - When Doves Cry

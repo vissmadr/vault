@@ -104,6 +104,17 @@ Discussing individuals and their goals and progress.
 
 ## Receptionist
 
+## Video Screens
+
+Big monitors and/or projectors to be able to watch grappling material in the gym.
+#wip
+
+## Chill Space
+
+The feel of a couch with PlayStation.
+Arcade games, board games, stuff like that.
+#wip
+
 ## Individual Progress Reviews
 
 ## Anonymous Talks

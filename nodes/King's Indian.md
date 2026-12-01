@@ -57,7 +57,7 @@ orientation: white
 **Double Kick**: The opponent may have his Knight and Bishop both on the `c` file. This is a common pattern. You can push your `c` pawn once, allowing your `b` pawn to kick both Bishop and Knight one by one. This may ruin his structure, while also developing your queenside pawns with tempo.
 
 ```chesser
-fen: r1bqk2r/ppp2ppp/2n1pn2/2bp4/8/2PP1NP1/PP2PPBP/RNBQ1RK1 w HQkq - 0 1
+fen: r1bqk2r/ppp2ppp/2n1pn2/2bp4/8/2PP1NP1/PP2PPBP/RNBQ1RK1 w kq - 0 1
 orientation: white
 ```
 

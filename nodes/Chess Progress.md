@@ -31,7 +31,7 @@ Li = `www.lichess.org`
 
 ## Training
 
-**Coordinate Names**: Name every square coordinate when moving a piece there.
+**Coordinates Names**: Name every square coordinate when moving a piece there.
 
 ## Progress
 
@@ -41,4 +41,5 @@ Beginning of the process.
 Setting up notes, accounts, and structure.
 
 **Random Puzzles**: Ch, 1569 rating, 128 puzzles, 1 hour.
-**Lessons**: Ch, basic and beginner, 30 minutes.
+**Lessons**: Ch and Li, basic and beginner, 1 hour.
+**Coordinates**: Li, W 16.33 B 13.11, 20 minutes.

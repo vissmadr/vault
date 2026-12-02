@@ -25,7 +25,6 @@ Abstract turn-based strategy board game.
 The game is played on a checkered board with 64 squares, arranged in an 8x8 square.
 
 **File**: The vertical columns, labeled alphabetically from `a` to `h`.
-. See [[Chess Files]]
 
 **Rank**: The horizontal rows, labeled numerically from `1` to `8`.
 

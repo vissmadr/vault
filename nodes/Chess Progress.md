@@ -19,13 +19,19 @@ Li = `www.lichess.org`
 
 **Random Puzzles**: Solving random puzzles.
 **Target Puzzles**: Solving targeted puzzles.
+**Play**: Playing 10-minute games.
 **Lessons**: Learning tactics and strategy.
 **Patterns**: Practicing specific patterns.
 **Openings**: Improving the opening.
+**Coordinates**: Improving board sense.
 
 ## Study
 
 [ ] [Short King](https://www.chessiswar.com/tyler1-chess/)
+
+## Training
+
+**Coordinate Names**: Name every square coordinate when moving a piece there.
 
 ## Progress
 

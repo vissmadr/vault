@@ -20,7 +20,6 @@ Li = `www.lichess.org`
 **Random Puzzles**: Solving random puzzles.
 **Target Puzzles**: Solving targeted puzzles.
 **Play**: Playing 10-minute games.
-**Review**: Reviewing played games.
 **Lessons**: Learning tactics and strategy.
 **Patterns**: Practicing specific patterns.
 **Openings**: Improving the opening.
@@ -43,8 +42,8 @@ Setting up notes, accounts, and structure.
 Going through some basics.
 Learning coordinate space.
 
-**Random Puzzles**: Ch, 1569 rating, 128 puzzles, 1 hour.
+**Random Puzzles**: Ch, 1569 Ch rating, 128 puzzles, 1 hour.
+**Target Puzzles**: Li, 1764 Li rating, 1 hour.
 **Lessons**: Ch and Li, basic and beginner, 1 hour.
 **Coordinates**: Li, W 16.33 B 13.11, 20 minutes.
-**Play**: Ch, 500-689 rating, 1 game.
-**Review**: 1 game.
+**Play**: Ch, 500-689 rating, 1 game, 1 review.

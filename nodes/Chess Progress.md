@@ -9,7 +9,7 @@ Personal chess progress.
 
 ---
 
-**Goal**: Progress from beginner to 1600 rating in under 2 years.
+**Goal**: Progress from 500 to 1600 rating in under 2 years.
 
 ## Legend
 
@@ -43,7 +43,7 @@ Going through some basics.
 Learning coordinate space.
 
 **Random Puzzles**: Ch, 1569 Ch rating, 128 puzzles, 1 hour.
-**Target Puzzles**: Li, 1764 Li rating, 1 hour.
+**Target Puzzles**: Li, 1811 Li rating, 1 hour.
 **Lessons**: Ch and Li, basic and beginner, 1 hour.
 **Coordinates**: Li, W 16.33 B 13.11, 20 minutes.
-**Play**: Ch, 500-689 rating, 1 game, 1 review.
+**Play**: Ch, 689 rating, 1 game, 1 review.

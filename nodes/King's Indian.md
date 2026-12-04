@@ -9,11 +9,11 @@ Versatile opening system for both White and Black.
 
 Characterized by a kingside [[Fianchetto]] and Knight.
 
+---
+
 ```chesser
 fen: rnbq1rk1/ppp1ppbp/3p1np1/8/8/3P1NP1/PPP1PPBP/RNBQ1RK1 w Qq - 0 1
 ```
-
----
 
 King's Indian is an adaptive [[Hypermodernism (Chess)|Hypermodern]] opening.
 
@@ -36,35 +36,36 @@ King's Indian is an adaptive [[Hypermodernism (Chess)|Hypermodern]] opening.
 
 **Retake**: Following [[Hypermodernism (Chess)|hypermodern]] principles, control the center indirectly while building the King's Indian structure, only to re-take it later.
 
-**Lines**: There are different ways to approach this, but the main King's Indian line is pushing the `e` pawn.
+**Lines**: There are different ways to approach this, but the main King's Indian line is pushing the `e` Pawn.
 
 The center, especially after pushing the `e` pawn, can either be opened or closed:
 
-- **Open**: If the opponent takes the center pawn, you should usually be in a good position to recapture and play for center control. After a series of recaptures, the Bishop diagonal and the Rook file can be opened.
-- **Closed**: If the opponent closes the center by a pawn lock, you can then choose to play for a kingside push, maneuvering your pieces to the kingside and opening it with a pawn storm.
+- **Open**: If the opponent takes the center Pawn, you should usually be in a good position to recapture and play for center control. After a series of recaptures, the Bishop diagonal and the Rook file can be opened.
+- **Closed**: If the opponent closes the center by a Pawn lock, you can then choose to play for a kingside push, maneuvering your pieces to the kingside and opening it with a Pawn storm.
 
 ### Plans
 
 ## Scenarios
 
-**Avoiding Bishop Trade**: If there's an enemy Bishop with Queen support attacking your Fianchetto Bishop, and your Rook is already moved out of the way, you can just retreat your Bishop. Preserving the Fianchetto Bishop can be good idea.
+**Avoiding Bishop Trade**: Preserving the Fianchetto Bishop can be good idea.
+If an enemy Bishop is attacking your Fianchetto Bishop, and your Rook is already moved out of the way, you can just retreat your Bishop back to the corner.
 
 ```chesser
 fen: r3kbnr/pppq1ppp/2n5/3pp3/8/3P1NPb/PPP1PP1P/RNBQR1KB w Qkq - 0 1
 orientation: white
 ```
 
-**Double Kick**: The opponent may have his Knight and Bishop both on the `c` file. This is a common pattern. You can push your `c` pawn once, allowing your `b` pawn to kick both Bishop and Knight one by one. This may ruin his structure, while also developing your queenside pawns with tempo.
+**Double Kick**: The opponent may have his Knight and Bishop both on the `c` file. This is a common pattern. You can push your `c` Pawn once, allowing your `b` Pawn to kick both Bishop and Knight one by one. This may ruin his structure, while also developing your Queen-side Pawns with tempo.
 
 ```chesser
 fen: r1bqk2r/ppp2ppp/2n1pn2/2bp4/8/2PP1NP1/PP2PPBP/RNBQ1RK1 w kq - 0 1
 orientation: white
 ```
 
-**Knight `a` and `c`**: The queenside Knight can be developed to the `c` file, either through `a` or `d`. The `a` pawn should be pushed forward to prevent the Knight from being kicked away.
+**Knight Outpost**: Seek Knight outposts around the Queen-side.
+You can first push your Pawn to guard the Knight from being kicked by the enemy pawn. Common when the center is locked.
 
 ```chesser
-fen: r1bq1rk1/1pp1ppbp/3p1np1/p1nP4/2P1P3/2N2N2/PPQ1BPPP/R1B1K2R w KQq - 0 1
+fen: r1bq1rk1/1pp2pbp/3p1np1/p1nPp3/2P1P3/2N2N1P/PP2BPP1/R1BQ1RK1 w - - 4 10
 orientation: black
 ```
-

@@ -42,8 +42,15 @@ Setting up notes, accounts, and structure.
 Going through some basics.
 Learning coordinate space.
 
-**Random Puzzles**: Ch, 1569 Ch rating, 128 puzzles, 1 hour.
+**Random Puzzles**: Ch, 1569 Ch rating, 1 hour.
 **Target Puzzles**: Li, 1811 Li rating, 1 hour.
 **Lessons**: Ch and Li, basic and beginner, 1 hour.
 **Coordinates**: Li, W 16.33 B 13.11, 20 minutes.
-**Play**: Ch, 689 rating, 1 game, 1 review.
+**Play**: Ch, 901 rating, 5 games.
+
+[k] [Pirc Defense Lesson 69](https://youtu.be/pEQdCWwH-YU?list=PLQKBpQZcRycrdFv_RC9rovYN1Wh6F_JPR)
+
+### `2026-12-03`
+
+**Random Puzzles**: Ch, 1673 Ch rating, 2 hours.
+**Play**: Ch, 914 Ch rating, ~10 games.

@@ -53,4 +53,15 @@ Learning coordinate space.
 ### `2026-12-03`
 
 **Random Puzzles**: Ch, 1673 Ch rating, 2 hours.
-**Play**: Ch, 914 Ch rating, ~10 games.
+**Play**: Ch, 953 Ch rating, 5 games.
+
+### `2026-12-04`
+
+**Random Puzzles**: Ch, 1718 Ch rating, 2 hours.
+**Play**: Ch, 914 Ch rating, 15 games.
+
+### `2026-12-05`
+
+**Random Puzzles**: Ch, 1690 Ch rating, 2 hours.
+**Play**: Ch, 953 Ch rating, 12 games.
+**Openings**: Ch, Pirc Defense (Black), 1 hour.

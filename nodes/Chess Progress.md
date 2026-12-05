@@ -62,6 +62,6 @@ Learning coordinate space.
 
 ### `2026-12-05`
 
-**Random Puzzles**: Ch, 1690 Ch rating, 2 hours.
-**Play**: Ch, 953 Ch rating, 12 games.
+**Random Puzzles**: Ch, 1690 Ch rating, 2 hours + 20 minutes.
+**Play**: Ch, 953 Ch rating, 12 games. #wip
 **Openings**: Ch, Pirc Defense (Black), 1 hour.

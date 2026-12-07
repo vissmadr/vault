@@ -15,11 +15,11 @@ Theory and concepts about pawns in chess.
 
 **Isolated Pawn**: Lone pawn with no adjacent pawns to support it.
 
-**Doubled Pawns**: See [[Doubled Pawns]]
+**Doubled Pawns**: See [[Doubled Pawns]].
 
-**Backward Pawn**: Pawn that has no support from other pawns because it's behind them.
+**Backward Pawn**: Pawn that has no support from other pawns because it is behind them.
 
-**Passed Pawn**: [[Passed Pawn]]
+**Passed Pawn**: See [[Passed Pawn]].
 
 **Protected Passed Pawn**: A passed pawn that is defended by another pawn.
 

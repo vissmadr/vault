@@ -32,19 +32,9 @@ When playing with a physical board, have a light square in the bottom-right corn
 
 ## Pieces
 
-Each player controls a set of 16 pieces, either white or black:
+**Chess Pieces**: See [[Chess Pieces]].
 
-- 8 Pawns
-- 2 Knights
-- 2 Bishops
-- 2 Rooks
-- 1 Queen
-- 1 King
-
-The Knight and Bishop are called _minor_ pieces.
-The Rook and Queen are called _major_ pieces.
-
-**Piece Value**: See [[Piece Value]]
+**Piece Value**: See [[Piece Value]].
 
 ## Gameplay
 

@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "e57e17f0e973fb26",
+        "id": "93e5877db48a3dd5",
         "type": "tabs",
         "children": [
           {
-            "id": "f30a7a2a1099c9dd",
+            "id": "d786bd6c7d8edb1e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nodes/Opposition (Chess).md",
+                "file": "nodes/Chess Pieces.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Opposition (Chess)"
+              "title": "Chess Pieces"
             }
           }
         ]
@@ -152,8 +152,11 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "f30a7a2a1099c9dd",
+  "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
+    "nodes/Chess Pieces.md",
+    "nodes/Piece Value.md~",
+    "nodes/Chess Pieces.md~",
     "nodes/Endgame (Chess Phase).md",
     "nodes/Philidor Position.md",
     "nodes/Chess Progress.md~",
@@ -170,13 +173,11 @@
     "nodes/Pirc Defense - Classical.md",
     "nodes/Chess Space.md~",
     "nodes/Chess Space.md",
-    "nodes/Chess Files.md~",
     "nodes/Chess Opening Principles.md",
     "nodes/Opening (Chess Phase).md",
     "nodes/King's Indian.md",
     "nodes/King's Indian Attack.md",
     "nodes/Fianchetto.md",
-    "nodes/Ageless Grappling.md~",
     "nodes/Lessons from Sebastian.md",
     "nodes/Lesson from Sebastian.md",
     "nodes/Pareto Principle.md",
@@ -188,8 +189,6 @@
     "nodes/Chess.md",
     "nodes/Abstract Machine.md",
     "nodes/AI Model.md",
-    "nodes/A-Star Algorithm.md",
-    "nodes/Affine Transformation.md",
     "Untitled.canvas",
     "las.png",
     "Argus.canvas",

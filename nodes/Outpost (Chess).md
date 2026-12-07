@@ -3,7 +3,6 @@ aliases:
   - Outpost
 context:
   - "[[Chess Strategy]]"
-  - "[[Chess Tactics]]"
 ---
 
 # Outpost (Chess)
@@ -39,3 +38,5 @@ Good players need to be able to create outposts.
 **Exploit Weaknesses**: Search for squares that are uncontrolled and aim to occupy them.
 
 **Passed Pawns**: Passed pawns usually create good outposts, as the piece occupying the outpost wouldn't be threatened by enemy pawns.
+
+**Pawn Advancement**: Even if the piece on the outpost is traded, sometimes that's still an advantage, as you advance the pawn of the outpost in the process.

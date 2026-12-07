@@ -13,7 +13,7 @@ Pawn with no opposing pawns blocking its path to promotion.
 
 **Promotion Threat**: The threat of promotion can sometimes be as strong as the promotion itself, as the opponent may be forced to address it.
 
-**Square Rule**: Useful to understand the [[Square Rule (Chess)|Square Rule]] for faster calculation.
+**Square Rule**: For faster calculation, understand the [[Square Rule (Chess)|Square Rule]].
 
 **King Escort**: Sometimes a passed pawn must be escorted by the King. See [[King and Pawn vs King]]
 

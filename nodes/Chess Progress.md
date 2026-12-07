@@ -66,3 +66,13 @@ Learning coordinate space.
 **Target Puzzles**: Li, #wip, 1832 rating.
 **Play**: Ch, 26 games, 948 rating.
 **Openings**: Ch, Pirc Defense, 1 hour.
+
+### `2026-12-06`
+
+#wip
+
+### `2026-12-07`
+
+#wip
+
+**Lessons**: Ch, completed lessons program.

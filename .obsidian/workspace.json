@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nodes/Tempo (Chess).md",
+                "file": "nodes/Opposition (Chess).md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Tempo (Chess)"
+              "title": "Opposition (Chess)"
             }
           }
         ]
@@ -154,8 +154,14 @@
   },
   "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
+    "nodes/Chess Progress.md~",
+    "nodes/Intermediate Move (Chess Tactic).md",
+    "nodes/Battery (Chess).md~",
     "nodes/Tempo (Chess).md~",
     "nodes/4913",
+    "nodes/Counterattack.md~",
+    "nodes/Counterattack.md",
+    "nodes/Intermediate Move (Chess Tactic).md~",
     "nodes/Chess.md~",
     "nodes/Chess Tactics.md~",
     "nodes/Chess Strategy.md~",
@@ -164,12 +170,8 @@
     "nodes/Chess.md",
     "nodes/Chess Board.md",
     "nodes/Chess Pieces.md",
-    "nodes/Piece Value.md~",
-    "nodes/Chess Pieces.md~",
     "nodes/Endgame (Chess Phase).md",
     "nodes/Philidor Position.md",
-    "nodes/Chess Progress.md~",
-    "nodes/King's Indian.md~",
     "nodes/King's Indian Defense.md",
     "nodes/Pirc Defense.md",
     "nodes/Pirc Defense Against The E-Pawn.md",
@@ -188,8 +190,6 @@
     "nodes/Dot Product.md",
     "nodes/Vector Operations.md",
     "nodes/Vector.md",
-    "nodes/Zero-Sum Game.md",
-    "nodes/Abstract Machine.md",
     "Untitled.canvas",
     "las.png",
     "Argus.canvas",

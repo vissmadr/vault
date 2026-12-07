@@ -7,7 +7,7 @@ context:
 
 # Battery (Chess)
 
-Formation that consists of two or more pieces controlling the same line.
+Formation that consists of two or more pieces supporting each other by controlling the same line.
 
 ---
 

@@ -20,3 +20,5 @@ orientation: white
 **Loss**: When a player takes one more move than necessary, he is said to have "lost tempo".
 
 **Forced**: Tempo can be forced from an opponent, often by putting him in check.
+
+When possible, develop with tempo, while making a threat at the same time.

@@ -2,7 +2,7 @@
 aliases:
   - Sacrifice
 context:
-  - "[[Chess Tactic]]"
+  - "[[Chess Tactics]]"
 ---
 
 # Sacrifice (Chess Tactic)

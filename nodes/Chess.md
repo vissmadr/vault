@@ -54,7 +54,7 @@ The Rook and Queen are called _major_ pieces.
 
 **Strategy**: Refers to the abstract long-term ideas and goals. See [[Chess Strategy]]
 
-**Tactics**: Refers to specific goals and patterns. See [[Chess Tactic|Chess Tactics]]
+**Tactics**: Refers to specific goals and patterns. See [[Chess Tactics|Chess Tactics]]
 
 ## Misc
 

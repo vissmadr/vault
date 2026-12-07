@@ -2,7 +2,7 @@
 aliases:
   - Desperado
 context:
-  - "[[Chess Tactic]]"
+  - "[[Chess Tactics]]"
 ---
 
 # Desperado (Chess Tactic)

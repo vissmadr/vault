@@ -2,7 +2,7 @@
 aliases:
   - Deflection
 context:
-  - "[[Chess Tactic]]"
+  - "[[Chess Tactics]]"
 ---
 
 # Deflection (Chess Tactic)

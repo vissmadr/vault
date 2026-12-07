@@ -2,7 +2,7 @@
 aliases:
   - Skewer
 context:
-  - "[[Chess Tactic]]"
+  - "[[Chess Tactics]]"
 ---
 
 # Skewer (Chess Tactic)

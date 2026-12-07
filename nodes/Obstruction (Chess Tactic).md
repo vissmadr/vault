@@ -2,7 +2,7 @@
 aliases:
   - Obstruction
 context:
-  - "[[Chess Tactic]]"
+  - "[[Chess Tactics]]"
 ---
 
 # Obstruction (Chess Tactic)

@@ -5,14 +5,13 @@ context:
 
 # Chess Strategy
 
-Refers to abstract and long-term winning ideas in chess.
+Refers to long-term winning ideas and concepts in chess.
 
 ---
 
+List of strategies:
+
 See [[Outpost (Chess)|Outpost]]
-
 See [[Exchange When Ahead]]
-
-See [[Castle-Based Attack Direction]]
-
 See [[Preserving Attack Complexity]]
+See [[Castle-Based Attack Direction]]

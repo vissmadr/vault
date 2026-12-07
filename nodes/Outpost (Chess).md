@@ -3,7 +3,7 @@ aliases:
   - Outpost
 context:
   - "[[Chess Strategy]]"
-  - "[[Chess Tactic]]"
+  - "[[Chess Tactics]]"
 ---
 
 # Outpost (Chess)

@@ -335,7 +335,7 @@ Lightweight, keyboard-driven, and highly customizable.
 aliases:
   - Skewer
 context:
-  - "[[Chess Tactic]]"
+  - "[[Chess Tactics]]"
 ---
 
 # Skewer (Chess Tactic)

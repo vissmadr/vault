@@ -2,7 +2,7 @@
 aliases:
   - Decoy
 context:
-  - "[[Chess Tactic]]"
+  - "[[Chess Tactics]]"
 ---
 
 # Decoy (Chess Tactic)

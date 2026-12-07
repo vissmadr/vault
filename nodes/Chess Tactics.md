@@ -5,13 +5,13 @@ context:
   - "[[Chess]]"
 ---
 
-# Chess Tactic
+# Chess Tactics
 
 Refers to specific winning patterns in chess.
 
 ---
 
-List of common tactics:
+List of tactics:
 
 - [[Fork (Chess Tactic)|Fork]]
 - [[Pin (Chess Tactic)|Pin]]

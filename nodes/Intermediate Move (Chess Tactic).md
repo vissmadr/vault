@@ -3,7 +3,7 @@ aliases:
   - Intermediate Move
   - Zwischenzug
 context:
-  - "[[Chess Tactic]]"
+  - "[[Chess Tactics]]"
 ---
 
 # Intermediate Move (Chess Tactic)

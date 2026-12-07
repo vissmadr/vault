@@ -2,7 +2,7 @@
 aliases:
   - Fork
 context:
-  - "[[Chess Tactic]]"
+  - "[[Chess Tactics]]"
 ---
 
 # Fork (Chess Tactic)

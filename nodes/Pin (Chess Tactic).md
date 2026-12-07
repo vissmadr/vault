@@ -2,7 +2,7 @@
 aliases:
   - Pin
 context:
-  - "[[Chess Tactic]]"
+  - "[[Chess Tactics]]"
 ---
 
 # Pin (Chess Tactic)

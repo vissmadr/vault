@@ -2,7 +2,7 @@
 aliases:
   - Discovered Attack
 context:
-  - "[[Chess Tactic]]"
+  - "[[Chess Tactics]]"
 ---
 
 # Discovered Attack (Chess Tactic)

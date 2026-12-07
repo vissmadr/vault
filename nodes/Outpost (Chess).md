@@ -7,27 +7,31 @@ context:
 
 # Outpost (Chess)
 
-Highly advantageous square on the board.
+Protected and advantageous square on the board.
 
 ---
 
 Outposts are a fundamental concept in positional chess.
 
+An outpost is a square where one of the pieces, usually a Knight, can be placed without being attacked by enemy Pawns. It's often in the opponent's half of the board and protected by your own Pawns.
+
 ## Characteristics
 
 Key characteristics that make a good outpost:
 
-**Pawn Support**: Usually protected by pawns.
+**Support**: Usually protected by Pawns.
 
-**Safe and Secure**: The square is not easily attacked.
+**Safety**: The square is not easily attacked, especially not by enemy Pawns.
 
 **Influential Position**: Generally a central and/or advanced position.
 
-## Importance
+## Positional Value
 
 While there is the concept of [[Piece Value|piece value]], there's also the subtle concept of positional value. A good outpost can be the focal point of a position.
 
-**Knight Outposts**: Knights are particularly effective on outposts as they can control many squares and are difficult to challenge.
+**Knight Outposts**: Knights are particularly effective on central outposts as they can control many squares and are difficult to challenge.
+
+**Pawn Advancement**: Even if the piece on the outpost is traded, this can still be an advantage, as you can advance the Pawn forward in the same tempo.
 
 ## Creation
 
@@ -38,5 +42,3 @@ Good players need to be able to create outposts.
 **Exploit Weaknesses**: Search for squares that are uncontrolled and aim to occupy them.
 
 **Passed Pawns**: Passed pawns usually create good outposts, as the piece occupying the outpost wouldn't be threatened by enemy pawns.
-
-**Pawn Advancement**: Even if the piece on the outpost is traded, sometimes that's still an advantage, as you advance the pawn of the outpost in the process.

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nodes/Chess Board.md",
+                "file": "nodes/Tempo (Chess).md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Chess Board"
+              "title": "Tempo (Chess)"
             }
           }
         ]
@@ -154,6 +154,7 @@
   },
   "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
+    "nodes/Tempo (Chess).md~",
     "nodes/4913",
     "nodes/Chess.md~",
     "nodes/Chess Tactics.md~",
@@ -170,7 +171,6 @@
     "nodes/Chess Progress.md~",
     "nodes/King's Indian.md~",
     "nodes/King's Indian Defense.md",
-    "nodes/King's Indian Defense.md~",
     "nodes/Pirc Defense.md",
     "nodes/Pirc Defense Against The E-Pawn.md",
     "nodes/Pirc Defense Against E5.md",

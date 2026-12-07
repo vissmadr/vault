@@ -11,3 +11,4 @@ context:
 
 ---
 
+**Battery**: Rooks are generally more powerful when they form a [[Battery (Chess)|Battery]].

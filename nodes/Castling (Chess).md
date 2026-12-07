@@ -23,3 +23,5 @@ The is both Kingside and Queenside castling.
 | --------- | ----- | ----- |
 | Kingside  | e → g | h → f |
 | Queenside | e → c | a → d |
+
+**Forced Denial**: Castling can be denied strategically, usually by attacking the castle squares, or by forcing the enemy King/Rook to move at least once.

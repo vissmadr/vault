@@ -19,6 +19,7 @@ List of tactics:
 - [[Discovered Attack (Chess Tactic)|Discovered Attack]]
 - [[Decoy (Chess Tactic)|Decoy]]
 - [[Deflection (Chess Tactic)|Deflection]]
+- [[Removing the Defender]]
 - [[Sacrifice (Chess Tactic)|Sacrifice]]
 - [[Desperado (Chess Tactic)|Desperado]]
 - [[Intermediate Move (Chess Tactic)|Intermediate Move]]

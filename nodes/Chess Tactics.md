@@ -7,7 +7,7 @@ context:
 
 # Chess Tactics
 
-Refers to specific winning patterns in chess.
+Refers to specific winning patterns and sequences in Chess.
 
 ---
 

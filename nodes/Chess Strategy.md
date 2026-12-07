@@ -5,7 +5,7 @@ context:
 
 # Chess Strategy
 
-Refers to long-term winning ideas and concepts in chess.
+Refers to abstract long-term winning ideas and concepts in Chess.
 
 ---
 

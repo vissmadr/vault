@@ -21,31 +21,19 @@ One player is _white_, and the other is _black_.
 
 **Objective**: Chess games can be won or lost via [[Checkmate]], or end in a [[Draw (Chess)]].
 
-## Board
-
-The game is played on a checkered board with 64 squares, arranged in an 8x8 square.
-
-**File**: The vertical columns, labeled alphabetically from `a` to `h`.
-
-**Rank**: The horizontal rows, labeled numerically from `1` to `8`.
-
-When playing with a physical board, have a light square in the bottom-right corner.
-
-## Pieces
+**Board**: See [[Chess Board]].
 
 **Chess Pieces**: See [[Chess Pieces]].
-
-**Piece Value**: See [[Piece Value]].
 
 ## Gameplay
 
 **Turn-based**: Players take turns, with white always starting first.
 
-**Perfect Information**: There is no hidden information. The whole board is visible.
+**Perfect Information**: There is no hidden information since the whole board is visible.
 
-**Strategy**: Refers to the abstract long-term ideas and goals. See [[Chess Strategy]]
+**Strategy**: Refers to abstract long-term winning ideas and concepts. See [[Chess Strategy]]
 
-**Tactics**: Refers to specific goals and patterns. See [[Chess Tactics|Chess Tactics]]
+**Tactics**: Refers to specific winning patterns and sequences. See [[Chess Tactics]].
 
 ## Misc
 

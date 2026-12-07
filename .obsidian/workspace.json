@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nodes/Chess Pieces.md",
+                "file": "nodes/Chess Board.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Chess Pieces"
+              "title": "Chess Board"
             }
           }
         ]
@@ -154,6 +154,12 @@
   },
   "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
+    "nodes/Chess Board.md~",
+    "nodes/Chess Space.md~",
+    "nodes/4913",
+    "nodes/Chess.md",
+    "nodes/Chess.md~",
+    "nodes/Chess Board.md",
     "nodes/Chess Pieces.md",
     "nodes/Piece Value.md~",
     "nodes/Chess Pieces.md~",
@@ -161,7 +167,6 @@
     "nodes/Philidor Position.md",
     "nodes/Chess Progress.md~",
     "nodes/King's Indian.md~",
-    "nodes/4913",
     "nodes/King's Indian Defense.md",
     "nodes/King's Indian Defense.md~",
     "nodes/Pirc Defense.md",
@@ -169,9 +174,7 @@
     "nodes/Pirc Defense.md~",
     "nodes/Pirc Defense Against The E-Pawn.md~",
     "nodes/Pirc Defense Against E5.md",
-    "nodes/Pirc Defense Against E5.md~",
     "nodes/Pirc Defense - Classical.md",
-    "nodes/Chess Space.md~",
     "nodes/Chess Space.md",
     "nodes/Chess Opening Principles.md",
     "nodes/Opening (Chess Phase).md",
@@ -186,9 +189,7 @@
     "nodes/Vector Operations.md",
     "nodes/Vector.md",
     "nodes/Zero-Sum Game.md",
-    "nodes/Chess.md",
     "nodes/Abstract Machine.md",
-    "nodes/AI Model.md",
     "Untitled.canvas",
     "las.png",
     "Argus.canvas",

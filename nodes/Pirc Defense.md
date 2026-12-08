@@ -29,4 +29,4 @@ orientation: black
 [[Pirc Defense - Byrne Variation]]
 [[Pirc Defense - 150 Attack]]
 
-[[Pirc Defense - Austrian]]
+[[Pirc Defense - Austrian Attack]]

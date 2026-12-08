@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nodes/Pirc Defense.md",
+                "file": "nodes/Pirc Defense - Austrian Attack.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Pirc Defense"
+              "title": "Pirc Defense - Austrian Attack"
             }
           }
         ]
@@ -154,16 +154,19 @@
   },
   "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
+    "nodes/Pirc Defense - 150 Attack.md",
+    "nodes/Pirc Defense - Austrian.md",
+    "nodes/Pirc Defense - Austrian Attack.md",
+    "nodes/Pirc Defense - Austrian.md~",
+    "nodes/Pirc Defense.md",
     "nodes/Chess Progress.md~",
     "nodes/4913",
     "nodes/Pirc Defense - Byrne Variation.md",
     "nodes/Pirc Defense - Byrne Variation.md~",
-    "nodes/Pirc Defense.md",
     "nodes/Pirc Defense.md~",
     "nodes/Pirc Defense Against The E-Pawn.md~",
     "nodes/Pirc Defense - 150 Attack.md~",
     "nodes/Pirc Defense - 150.md",
-    "nodes/Pirc Defense - 150 Attack.md",
     "nodes/Pirc Defense - 150.md~",
     "nodes/Pirc Defense - Delayed 150 Attack.md~",
     "nodes/Pirc Defense - Classical.md",
@@ -171,7 +174,6 @@
     "nodes/Pirc.md",
     "nodes/Pirc Defense - Classical.md~",
     "nodes/Intermediate Move (Chess Tactic).md",
-    "nodes/Battery (Chess).md~",
     "nodes/Counterattack.md",
     "nodes/Chess.md",
     "nodes/Chess Board.md",
@@ -188,7 +190,6 @@
     "nodes/King's Indian Attack.md",
     "nodes/Fianchetto.md",
     "nodes/Lessons from Sebastian.md",
-    "nodes/Lesson from Sebastian.md",
     "Untitled.canvas",
     "las.png",
     "Argus.canvas",

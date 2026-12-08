@@ -7,7 +7,7 @@ context:
 
 "little flank"
 
-Fianchetto is when a bishop is developed to the second rank of the adjacent `b` or `g` file, the knight pawn having been moved forward.
+Fianchetto is when a Bishop is developed to the second rank of the adjacent `b` or `g` file, with the Knight Pawn having been moved forward.
 
 ---
 

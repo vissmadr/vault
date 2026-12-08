@@ -26,6 +26,6 @@ orientation: black
 **Queenside Development**: After kicking White's Bishop, Black can start expanding on the queenside with Pawns such as `c6` and `b5`, a versatile Knight on `d7` covering the center, and if White castles Queenside, potentially attacking with Queen on `a5`:
 
 ```chesser
-fen: rnb1k2r/p3ppb1/2pp1npp/qp6/3PP3/2N1BP2/PPPQ2PP/2KR1BNR w kq - 0 1
+fen: r1bqk2r/p2nppb1/2pp1npp/1p6/3PP3/2N1BP2/PPPQ2PP/2KR1BNR w kq - 0 1
 orientation: black
 ```

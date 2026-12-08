@@ -27,4 +27,4 @@ Personal chess progress.
 | 2026-12-05 | 108+22  | 1698   | 26    | 948    | yes     | Opening study.    |
 | 2026-12-06 |         |        | 1     | 956    |         |                   |
 | 2026-12-07 | 98      | 1755   | 8     | 960    | yes     | Opposition study. |
-| 2026-12-08 | 54      | 1704   | 7     | 952    |         | Opening study.    |
+| 2026-12-08 | 54      | 1704   | 7     | 952    | yes     | Opening study.    |

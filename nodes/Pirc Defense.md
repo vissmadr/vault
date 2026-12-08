@@ -1,6 +1,6 @@
 ---
 context:
-- "[[King's Indian]]"
+  - "[[Opening (Chess Phase)]]"
 ---
 
 # Pirc Defense
@@ -22,7 +22,7 @@ orientation: black
 
 ## Variations
 
-See [[Pirc Defense Against The E-Pawn]]
+[[Pirc Defense Against The E-Pawn]]
 
 [[Pirc Defense - Classical]]
 

@@ -26,6 +26,7 @@ See [[Pirc Defense Against The E-Pawn]]
 
 [[Pirc Defense - Classical]]
 
-[[Pirc Defense - Austrian]]
+[[Pirc Defense - Byrne Variation]]
+[[Pirc Defense - 150 Attack]]
 
-[[Pirc Defense - 150]]
+[[Pirc Defense - Austrian]]

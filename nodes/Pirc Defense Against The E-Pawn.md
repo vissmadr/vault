@@ -5,7 +5,7 @@ context:
 
 # Pirc Defense Against The E-Pawn
 
-Reacting to the white's E-Pawn while playing the [[Pirc Defense]].
+Reacting to the White's `e` Pawn push while playing the [[Pirc Defense]].
 
 ---
 

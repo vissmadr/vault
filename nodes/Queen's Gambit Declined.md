@@ -1,6 +1,6 @@
 ---
 context:
-  - "[[Opening (Chess Phase)]]"
+  - "[[Chess Openings]]"
 ---
 
 # Queen's Gambit Declined

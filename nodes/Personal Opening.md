@@ -3,7 +3,7 @@ context:
   - "[[Chess Openings]]"
 ---
 
-# Personal Opening (Chess)
+# Personal Opening
 
 My personal opening in Chess for both Black and White.
 

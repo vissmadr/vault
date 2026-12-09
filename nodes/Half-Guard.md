@@ -157,7 +157,8 @@ Walk walk walk again.
 
 _Problem 3: Adressing the guillotine threat_
 
-Not really the highest threat.
+Don't worry too much about it.
+Any form of offbalance is good.
 
 Tuck everything in.
 Keep your head (ear) tight to his chest.
@@ -165,3 +166,49 @@ Keep your head on the near side of his chest.
 
 Walk the kosoto walk and do the same sweep.
 When on top, his guillotine (if still there) can become a weakness for him.
+
+_Problem 3.5: Adressing the Darce threat_
+
+Against more Darce choke and less guillotine, when his support arm is deeper.
+
+Bring your tight-waist arm lower, grabbing his leg.
+This relieves much of his darce pressure.
+
+Bump him up, since he can't post up.
+Then, either if he posts or not, continue to your sweep.
+
+## Hiza Gatame
+
+_Setup and mechanics_
+
+(Dogbar from the bottom)
+
+This is when his knee is lifted up, denying our kosoto control.
+
+Center your hips towards the ceiling.
+Lower your leg grip so it's more towards his ankle.
+Adjust your leg grip to a triangle form.
+Squeeze the tight waist, preferably with both hands locked around him.
+Start bridging for the kneebar finish.
+
+If he turns his knee back to the inside in order to defend the dogbar, good, continue to the default sweep.
+
+Don't forget to always keep the pressure with your hip into his knee.
+
+This is not the highest percentage finish, but it's still a valid threat.
+
+_Topside finish_
+
+#wip
+
+## Ankle Pick
+
+_The Sweep: Controlling the foot_
+
+When he leans away from you to prevent contact, and is on his knee.
+
+Start by offbalancing him towards you, so he can react and lean away even more.
+Transfer your tight-waist grip into grabbing his ankle overtop, preferably by the shoelaces.
+Can temporarily even use both hands to grab his ankle.
+
+#wip v2 43:19

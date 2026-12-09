@@ -36,3 +36,7 @@ This is an adaptive [[Hypermodernism (Chess)|Hypermodern]] opening.
 **Diagonal**: The fianchetto Bishop can control the diagonal from afar, and preserving it is usually a good idea.
 
 **Center**: Following [[Hypermodernism (Chess)|Hypermodern]] principles, the center can be controlled indirectly at first, only to be retaken later.
+
+## Patterns
+
+See [[Reacting to E-Pawn Rush]].

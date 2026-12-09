@@ -6,6 +6,9 @@ context:
 # Half-Guard
 
 #empty
+#wip
+
+#rename ?
 
 ---
 
@@ -108,3 +111,57 @@ Essential skills to make half-guard work.
 ### Pin Escapes
 
 ### Guard Position
+
+## Tight Waist
+
+#wip
+
+_Lower leg shift mechanics_
+_Roll through sweep_
+
+Lower leg shift
+
+**Kosoto hook**: 
+Catch the end of his leg
+Lift his leg constantly
+TIGHT TIGHT TIGHT
+
+Tight waist grips
+One on the waist or leg, the other scooping the other leg
+
+Put his knee on the floor at all times
+With his knee up he can wiggle out and escape
+
+Sheering motion with the legs on his knee
+
+Concave becomes convex, transferring effort into his knee and hips
+
+Walk the circle
+Walk walk walk...
+
+Don't settle for a mediocre sweep
+Continue until his hips and knees point in the other direction
+
+_Problem 1: Adressing the posted arm_
+
+Walk the circle
+Walk walk walk...
+Even if he posts, still walk, your radius is smaller than his
+
+_Problem 2: Adressing the posted leg_
+There we have 2/3 of our prerequisites - we have the backheel kosoto, and we have the tight waist
+but we don't have the leg scoop
+What we do is we pull to offbalance them first, and then V-grip his posted leg below the knee, and lift it.
+When we lift, our arm is pointed high into the air.
+Walk walk walk again.
+
+_Problem 3: Adressing the guillotine threat_
+
+Not really the highest threat.
+
+Tuck everything in.
+Keep your head (ear) tight to his chest.
+Keep your head on the near side of his chest.
+
+Walk the kosoto walk and do the same sweep.
+When on top, his guillotine (if still there) can become a weakness for him.

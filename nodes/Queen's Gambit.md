@@ -5,11 +5,7 @@ context:
 
 # Queen's Gambit
 
-Classic chess [[Opening (Chess Phase)|Opening]].
-
-Moves: `d4 d5`, `c4`
-
----
+Characterized by `d4`, `d5`, and `c4`.
 
 ```chesser
 fen: rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq c3 0 1

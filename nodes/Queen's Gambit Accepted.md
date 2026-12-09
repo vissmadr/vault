@@ -9,8 +9,6 @@ Continuation of the [[Queen's Gambit]] opening when Black accepts the gambit and
 
 Moves: `d4 d5`, `c4 dxc4`.
 
----
-
 ```chesser
 fen: rnbqkbnr/ppp1pppp/8/8/2pP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 1
 ```

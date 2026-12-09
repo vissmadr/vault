@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nodes/King's Indian Defense.md",
+                "file": "nodes/Queen's Gambit Declined.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "King's Indian Defense"
+              "title": "Queen's Gambit Declined"
             }
           }
         ]
@@ -154,23 +154,29 @@
   },
   "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
+    "nodes/Queen's Gambit Declined.md~",
+    "nodes/Queen's Gambit Accepted.md",
+    "nodes/Queen's Gambit Accepted.md~",
+    "nodes/4913",
+    "nodes/Queen's Gambit.md",
+    "nodes/Queen's Gambit.md~",
+    "nodes/Fianchetto.md",
+    "nodes/Fianchetto.md~",
+    "nodes/Czech Pirc Defense.md",
+    "nodes/Czech Pirc Defense.md~",
+    "nodes/Opening (Chess Phase).md~",
+    "nodes/Damiano Defense.md",
+    "nodes/Damiano Defense.md~",
     "nodes/King's Indian Defense.md~",
     "nodes/Pirc Defense.md",
     "nodes/King's Indian Attack.md",
     "nodes/Pirc Defense.md~",
     "nodes/Chess Openings.md~",
-    "nodes/Personal Opening (Chess).md~",
-    "nodes/King's Indian Attack.md~",
-    "nodes/4913",
     "nodes/King's Indian Defense.md",
     "nodes/Chess Openings.md",
-    "nodes/King's Indian.md~",
-    "nodes/Hypermodernism (Chess).md~",
-    "nodes/Fianchetto.md~",
     "nodes/Pirc Defense - Austrian Attack.md",
     "nodes/Pirc Defense - 150 Attack.md",
     "nodes/Pirc Defense - Austrian.md",
-    "nodes/Pirc Defense - Austrian.md~",
     "nodes/Pirc Defense - Byrne Variation.md",
     "nodes/Pirc Defense - 150.md",
     "nodes/Pirc Defense - Classical.md",
@@ -184,11 +190,6 @@
     "nodes/Endgame (Chess Phase).md",
     "nodes/Philidor Position.md",
     "nodes/Pirc Defense Against The E-Pawn.md",
-    "nodes/Pirc Defense Against E5.md",
-    "nodes/Chess Space.md",
-    "nodes/Chess Opening Principles.md",
-    "nodes/Opening (Chess Phase).md",
-    "nodes/King's Indian.md",
     "Untitled.canvas",
     "las.png",
     "Argus.canvas",

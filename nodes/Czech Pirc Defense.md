@@ -1,32 +1,18 @@
 ---
 context:
-  - "[[Opening (Chess Phase)]]"
+  - "[[Chess Openings]]"
 ---
 
 # Czech Pirc Defense
 
-Versatile counterplay opening for Black.
-
-Characterized by: `Nf6` `d6` `c6`.
-
----
+Characterized by: `Nf6 d6 c6` for Black.
 
 ```chesser
 fen: rnbqkb1r/pp2pppp/2pp1n2/8/3PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 4
 orientation: black
 ```
 
-**Versatile**: Can be played in almost any game.
-
-## Strategy
-
-The general strategy is to:
-
-1. Attempt a trap
-2. Control the center
-3. Develop pieces
-
-### Queen Line
+## Queen Line
 
 The Queen can be developed on `a5`, often pinning the `c3` Knight to the King.
 

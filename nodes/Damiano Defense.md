@@ -1,13 +1,11 @@
 ---
 context:
-  - "[[Opening (Chess Phase)]]"
+  - "[[Chess Openings]]"
 ---
 
 # Damiano Defense
 
 Weak chess opening, often used by beginners, beginning with: `e4 e5` `Nf3 f6?`.
-
----
 
 ```chesser
 fen: rnbqkbnr/pppp2pp/5p2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3

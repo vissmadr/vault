@@ -237,3 +237,6 @@ If the rule you followed brought you to this, of what use was the rule?
 
 Awareness is the first line of defense.
 \- John Danaher
+
+Will is the measure of all things.
+\- null

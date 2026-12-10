@@ -13,9 +13,9 @@ Personal chess progress.
 
 ## Plan
 
-[ ] Study: [Short King](https://www.chessiswar.com/tyler1-chess/)
-
 **Puzzles**: Spend most of the time solving puzzles.
+
+[ ] Endgame study
 
 ## Process
 
@@ -28,7 +28,7 @@ Personal chess progress.
 | 2026-12-06 |         |        | 1     | 956    |              |            |
 | 2026-12-07 | 98      | 1755   | 8     | 960    | Opposition   |            |
 | 2026-12-08 | 105     | 1653   | 8     | 961    | Opening      |            |
-| 2026-12-09 |         |        |       |        | Opening      |            |
+| 2026-12-09 | 82      | 1769   | 7     | 949    | Opening      |            |
 | 2026-12-10 |         |        |       |        |              |            |
 | 2026-12-11 |         |        |       |        |              |            |
 | 2026-12-12 |         |        |       |        |              |            |

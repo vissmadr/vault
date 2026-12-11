@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nodes/King and Rook Checkmate.md",
+                "file": "nodes/King and Queen Checkmate.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "King and Rook Checkmate"
+              "title": "King and Queen Checkmate"
             }
           }
         ]
@@ -154,10 +154,11 @@
   },
   "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
-    "nodes/King and Rook Checkmate.md~",
+    "nodes/King and Queen Checkmate.md~",
     "nodes/Checkmate Pattern.md",
-    "nodes/King and Queen Checkmate.md",
     "nodes/King and Rook Checkmate.md",
+    "nodes/King and Rook Checkmate.md~",
+    "nodes/King and Queen Checkmate.md",
     "nodes/Chess Progress.md~",
     "nodes/Chess Openings.md~",
     "nodes/Reacting to E-Pawn Rush.md",

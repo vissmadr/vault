@@ -327,6 +327,12 @@ _There are many ways to repeat previous actions._
 `Ctrl i`: Jump forward.
 `Ctrl o`: Jump backward.
 
+## Multi-cursor
+
+`Q`: create multi-cursor.
+`zq`: create many multi-cursors.
+`Ctrl l`: clear multi-cursors.
+
 ## Digraphs
 
 _Digraphs allow to insert special Unicode characters using easy-to-remember key sequences._

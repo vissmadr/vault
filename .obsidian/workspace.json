@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nodes/Chess Openings.md",
+                "file": "nodes/King and Rook Checkmate.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Chess Openings"
+              "title": "King and Rook Checkmate"
             }
           }
         ]
@@ -154,6 +154,8 @@
   },
   "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
+    "nodes/King and Rook Checkmate.md~",
+    "nodes/Checkmate Pattern.md",
     "nodes/Chess Openings.md~",
     "nodes/Reacting to E-Pawn Rush.md",
     "nodes/Queen's Gambit Declined.md~",
@@ -188,7 +190,6 @@
     "nodes/Counterattack.md",
     "nodes/Chess.md",
     "nodes/Chess Board.md",
-    "nodes/Chess Pieces.md",
     "Untitled.canvas",
     "las.png",
     "Argus.canvas",

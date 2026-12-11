@@ -17,20 +17,12 @@ From any King & Rook vs King position, the basic idea is to box the enemy King i
 fen: 8/8/8/8/8/4K3/8/R3k3 w - - 0 1
 ```
 
-## Kings Align
+## Enemy King Opposition
 
-To checkmate a running King on the final file, have your King on an adjacent rank:
+The idea is to force the enemy King to give you [[Opposition (Chess)|Opposition]]. With the Kings aligned, deliver checkmate with the Rook on the final rank.
 
-```chesser
-fen: 5k2/R7/4K3/8/8/8/8/8 b - - 0 1
-```
+**Forced Opposition**: To force him into opposition, your King needs to have diagonal opposition to the enemy King. Then chase him towards the final ranks, and on the way back he will oppose your King.
 
-When the enemy King moves, follow him. If they're not positioned properly, move your Rook to skip one turn.
+**Turn Skip**: You can always move your Rook once to essentially skip a turn with your King, forcing the opposition.
 
-The goal is to align the Kings on the same rank:
-
-```chesser
-fen: 5k2/1R6/5K2/8/8/8/8/8 w - - 0 1
-```
-
-With the Kings aligned, deliver checkmate with the Rook.
+**Final Rank Chase**: Same rules apply to force the enemy King into the final rank.

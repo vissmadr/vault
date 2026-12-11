@@ -12,6 +12,7 @@ Recognizable pattern that allows for [[Checkmate]] opportunity.
 ---
 
 Lone King patterns:
+
 - [[King and Rook Checkmate]]
 - [[King and Queen Checkmate]]
 

@@ -9,11 +9,7 @@ Rare but fundamental [[Checkmate Pattern]] done by a King and two Bishops.
 
 ---
 
-From any King & two Bishops vs King position, the idea is to push the enemy King into a corner of the board and deliver a systematic [[Checkmate|checkmate]].
-
-**Forced**: Checkmate can always be forced in this scenario.
-
-**Full System**: From any position, the system is this:
+From any King & two Bishops vs King position, push the enemy King into a corner of the board and deliver a systematic [[Checkmate|checkmate]].
 
 1. Form a center cone.
 2. Push the King.

@@ -1,11 +1,9 @@
 ---
-aliases:
-  - Square Rule
 context:
   - "[[Chess]]"
 ---
 
-# Square Rule (Chess)
+# Rule of the Square
 
 Visualization technique to quickly assess if a Pawn can promote before the enemy King reaches it.
 

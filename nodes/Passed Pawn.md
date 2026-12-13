@@ -13,8 +13,8 @@ Pawn with no opposing pawns blocking its path to promotion.
 
 **Promotion Threat**: The threat of promotion can sometimes be as strong as the promotion itself, as the opponent may be forced to address it.
 
-**Square Rule**: For faster calculation, understand the [[Square Rule (Chess)|Square Rule]].
+**Square Rule**: For faster calculation, understand the [[Rule of the Square]].
 
 **King Escort**: Sometimes a passed pawn must be escorted by the King. See [[King and Pawn vs King]]
 
-**Passed Pawn Chain**: Two or more passed pawns that can defend each other. Can be extremely powerful, as they can advance together, supporting each other, making them difficult to stop.
+**Passed Pawn Chain**: Two or more passed pawns that can defend each other can be extremely powerful, as they can advance together, supporting each other, making them difficult to stop.

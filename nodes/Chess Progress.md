@@ -17,6 +17,13 @@ Personal chess progress.
 
 **Endgame**: Study and practice endgame positions.
 
+[ ] Write many chess endgames in vault.
+. Many Pawn endgames, Rook endgames, Queen endgames, etc.
+. Better structure for endgame stuff.
+[ ] Two Bishop checkmate.
+[ ] Shouldering.
+[ ] Triangulation.
+
 ## Process
 
 | Date       | Puzzles | Rating | Games | Rating | Study                     |

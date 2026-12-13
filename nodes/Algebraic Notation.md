@@ -5,7 +5,7 @@ context:
   - "[[Chess Notation]]"
 ---
 
-# Algebraic Notation (Chess)
+# Algebraic Notation
 
 The standard [[Chess Notation]].
 

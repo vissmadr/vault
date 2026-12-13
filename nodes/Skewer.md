@@ -5,7 +5,7 @@ context:
   - "[[Chess Tactics]]"
 ---
 
-# Skewer (Chess Tactic)
+# Skewer
 
 When an attacked piece has to move and expose a less-valuable piece to the same attack.
 

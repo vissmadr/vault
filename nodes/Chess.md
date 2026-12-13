@@ -19,7 +19,7 @@ One player is _white_, and the other is _black_.
 
 **Deterministic**: There is no randomness in chess.
 
-**Objective**: Chess games can be won or lost via [[Checkmate]], or end in a [[Draw (Chess)]].
+**Objective**: Chess games can be won or lost via [[Checkmate]], or end in a [[Draw]].
 
 **Board**: See [[Chess Board]].
 

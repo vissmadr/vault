@@ -21,6 +21,6 @@ There are no absolutes.
 
 **Control the center**: The central squares (`d4`, `e4`, `d5`, `e5`) are generally the most important ones. Try to control them if possible.
 
-**Connect the Rooks**: Rooks work better when connected as a [[Battery (Chess)|Battery]].
+**Connect the Rooks**: Rooks work better when connected as a [[Battery]].
 
 **Develop plans, not just pieces**: Rather than developing aimlessly, it's important to use tactics and strategy.

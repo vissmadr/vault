@@ -13,6 +13,6 @@ Fianchetto is when a Bishop is developed to the second rank of the adjacent `b` 
 fen: rn1qk1nr/pbppppbp/1p4p1/8/8/1P4P1/PBPPPPBP/RN1QK1NR w KQkq - 4 5
 ```
 
-**Hypermodern Staple**: The fianchetto is a staple of many [[Hypermodernism (Chess)|Hypermodern]] [[Opening|Openings]], which often delay direct occupation of the centre.
+**Hypermodern Staple**: The fianchetto is a staple of many [[Hypermodernism|Hypermodern]] [[Opening|Openings]], which often delay direct occupation of the centre.
 
 **Bishop**: One of the major benefits of the fianchetto is that it often allows the fianchettoed bishop to become more active.

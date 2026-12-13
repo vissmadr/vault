@@ -6,7 +6,7 @@ context:
   - "[[Chess]]"
 ---
 
-# Hypermodernism (Chess)
+# Hypermodernism
 
 School of thought in chess focused on controlling the center indirectly with pieces rather than occupying it with pawns early.
 

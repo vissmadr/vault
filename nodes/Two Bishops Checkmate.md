@@ -43,7 +43,7 @@ fen: 1k6/8/1BBK4/8/8/8/8/8 b - - 0 1
 
 ## Checkmate
 
-When the King is on the back rank, use one of two patterns to deliver checkmate without causing an accidental [[Stalemate (Chess)]].
+When the King is on the back rank, use one of two patterns to deliver checkmate without causing an accidental [[Stalemate]].
 
 ### Corner
 

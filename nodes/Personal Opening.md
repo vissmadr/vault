@@ -15,7 +15,7 @@ fen: rnbq1rk1/ppp1ppbp/3p1np1/8/8/3P1NP1/PPP1PPBP/RNBQ1RK1 w Qq - 0 1
 
 Characterized by a kingside [[Fianchetto]], Knight on the `f` file, Pawn on the `d` file, and castle.
 
-This is an adaptive [[Hypermodernism (Chess)|Hypermodern]] opening.
+This is an adaptive [[Hypermodernism|Hypermodern]] opening.
 
 **Transpositions**: Everything is a variation/transposition of the [[King's Indian Attack]], [[King's Indian Defense]] and [[Pirc Defense]] openings.
 
@@ -35,7 +35,7 @@ This is an adaptive [[Hypermodernism (Chess)|Hypermodern]] opening.
 
 **Diagonal**: The fianchetto Bishop can control the diagonal from afar, and preserving it is usually a good idea.
 
-**Center**: Following [[Hypermodernism (Chess)|Hypermodern]] principles, the center can be controlled indirectly at first, only to be retaken later.
+**Center**: Following [[Hypermodernism|Hypermodern]] principles, the center can be controlled indirectly at first, only to be retaken later.
 
 ## Patterns
 

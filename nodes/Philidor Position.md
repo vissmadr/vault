@@ -5,7 +5,7 @@ context:
 
 # Philidor Position
 
-Fundamental [[Endgame]] system that forces a [[Draw (Chess)|Draw]] for the defending side.
+Fundamental [[Endgame]] system that forces a [[Draw]] for the defending side.
 
 Involves a King and Rook vs King, Rook and Pawn scenario.
 
@@ -15,7 +15,7 @@ Involves a King and Rook vs King, Rook and Pawn scenario.
 fen: 8/8/8/8/2kp4/6R1/7r/3K4 b - - 0 1
 ```
 
-The attacker is up a pawn and is threatening to promote, but if the defender gets to the Philidor position, he can then force a [[Draw (Chess)|Draw]] if played correctly.
+The attacker is up a pawn and is threatening to promote, but if the defender gets to the Philidor position, he can then force a [[Draw]] if played correctly.
 
 ## System
 

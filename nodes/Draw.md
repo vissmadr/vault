@@ -5,7 +5,7 @@ context:
   - "[[Chess]]"
 ---
 
-# Draw (Chess)
+# Draw
 
 Game end condition in [[Chess]] where neither player wins.
 
@@ -14,7 +14,7 @@ Game end condition in [[Chess]] where neither player wins.
 The ways a chess game can be drawn:
 
 - **Mutual Agreement**: When both players agree to draw at any point during the game.
-- **Stalemate**: See [[Stalemate (Chess)]]
+- **Stalemate**: See [[Stalemate]]
 - **Threefold Repetition**: When the same set of moves is repeated three times.
 - **Fifty-Move Rule**: After 50 consecutive moves are made without any pawn movement or capture.
 - **Perpetual Check**: If one player can continuously check the opponent without leading to any progress.

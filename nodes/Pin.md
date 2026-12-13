@@ -5,7 +5,7 @@ context:
   - "[[Chess Tactics]]"
 ---
 
-# Pin (Chess Tactic)
+# Pin
 
 When a piece is under attack and cannot move without exposing another to the same attack.
 

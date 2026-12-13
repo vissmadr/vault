@@ -5,7 +5,7 @@ context:
   - "[[Chess Strategy]]"
 ---
 
-# Battery (Chess)
+# Battery
 
 Formation that consists of two or more pieces supporting each other by controlling the same line.
 

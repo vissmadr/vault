@@ -3,7 +3,7 @@ context:
   - "[[Chess]]"
 ---
 
-# Hanging Piece (Chess)
+# Hanging Piece
 
 An unprotected piece that can be captured for free.
 

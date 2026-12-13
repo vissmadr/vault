@@ -5,7 +5,7 @@ context:
 
 # Castle-Based Attack Direction
 
-How [[Castling (Chess)|Castling]] affects the general direction of attack.
+How [[Castling]] affects the general direction of attack.
 
 ---
 

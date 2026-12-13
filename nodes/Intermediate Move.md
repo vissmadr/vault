@@ -7,7 +7,7 @@ context:
   - "[[Chess Tactics]]"
 ---
 
-# Intermediate Move (Chess Tactic)
+# Intermediate Move
 
 (aka. Zwischenzug, In-between Move)
 

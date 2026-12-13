@@ -5,10 +5,10 @@ context:
   - "[[Chess Tactics]]"
 ---
 
-# Decoy (Chess Tactic)
+# Decoy
 
 Luring an enemy piece away from its defensive role.
 
 ---
 
-See [[Deflection (Chess Tactic)|Deflection]]
+See [[Deflection]]

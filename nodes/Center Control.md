@@ -3,7 +3,7 @@ context:
   - "[[Chess Strategy]]"
 ---
 
-# Center Control (Chess)
+# Center Control
 
 #empty
 

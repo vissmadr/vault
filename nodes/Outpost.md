@@ -5,7 +5,7 @@ context:
   - "[[Chess Strategy]]"
 ---
 
-# Outpost (Chess)
+# Outpost
 
 Protected and advantageous square on the board.
 

@@ -5,7 +5,7 @@ context:
   - "[[Chess]]"
 ---
 
-# Castling (Chess)
+# Castling
 
 Chess move in which the King moves two squares toward a Rook, and the Rook lands on the square the King crossed. Both pieces move in one turn.
 

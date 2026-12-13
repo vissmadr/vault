@@ -5,7 +5,7 @@ context:
   - "[[Chess Tactics]]"
 ---
 
-# Discovered Attack (Chess Tactic)
+# Discovered Attack
 
 When a piece moves, revealing a previously blocked attack line.
 

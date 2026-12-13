@@ -3,7 +3,7 @@ aliases:
 context:
 ---
 
-# Piece Development (Chess)
+# Piece Development
 
 #empty
 

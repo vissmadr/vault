@@ -5,9 +5,9 @@ context:
   - "[[Chess Tactics]]"
 ---
 
-# Obstruction (Chess Tactic)
+# Obstruction
 
-When a piece is deliberately moved or [[Sacrifice (Chess Tactic)|Sacrificed]] to block (obstruct) a square.
+When a piece is deliberately moved or [[Sacrifice|Sacrificed]] to block (obstruct) a square.
 
 ---
 

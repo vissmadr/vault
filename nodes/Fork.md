@@ -5,6 +5,6 @@ context:
   - "[[Chess Tactics]]"
 ---
 
-# Fork (Chess Tactic)
+# Fork
 
 When a piece attacks two or more pieces simultaneously.

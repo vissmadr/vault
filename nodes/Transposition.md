@@ -5,7 +5,7 @@ context:
   - "[[Chess]]"
 ---
 
-# Transposition (Chess)
+# Transposition
 
 The concept of reaching the same position through other different move orders.
 

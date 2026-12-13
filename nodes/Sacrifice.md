@@ -5,6 +5,6 @@ context:
   - "[[Chess Tactics]]"
 ---
 
-# Sacrifice (Chess Tactic)
+# Sacrifice
 
 Willingly sacrificing a piece in order to gain advantage.

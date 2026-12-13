@@ -5,7 +5,7 @@ context:
   - "[[Chess]]"
 ---
 
-# Tempo (Chess)
+# Tempo
 
 Tempo in Chess is a single player turn/move.
 

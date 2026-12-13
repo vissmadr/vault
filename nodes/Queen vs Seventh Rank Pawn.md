@@ -16,7 +16,7 @@ Involves a King and Queen vs King and Pawn on the seventh rank.
 fen: Q7/1K6/8/8/8/4k3/3p4/8 w - - 0 1
 ```
 
-The defender threatens to promote the pawn and [[Draw (Chess)|Draw]] the game, but the attacker can force a [[Checkmate]] if he plays the system properly.
+The defender threatens to promote the pawn and [[Draw]] the game, but the attacker can force a [[Checkmate]] if he plays the system properly.
 
 **After Pawn Race**: The position can often arise after pawn race scenarios, where one side is always first with the Queen promotion.
 
@@ -42,7 +42,7 @@ When the Queen is next to the enemy pawn and King, there are only a few adequate
 The goal of the Queen is to prevent promotion by either:
 
 - Checking the enemy King
-- [[Pin (Chess Tactic)|Pinning]] the pawn to him.
+- [[Pin|Pinning]] the pawn to him.
 
 ### King Move
 

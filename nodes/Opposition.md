@@ -5,9 +5,9 @@ context:
   - "[[Chess]]"
 ---
 
-# Opposition (Chess)
+# Opposition
 
-Situation where two Kings block each other on the same file or rank.
+Two Kings blocking each other on the same file or rank.
 
 ---
 
@@ -15,7 +15,7 @@ Situation where two Kings block each other on the same file or rank.
 fen: 8/8/8/4k3/8/4K3/8/8 w - - 0 1
 ```
 
-Since the Kings cannot move any closer to each other, each King prevents the other's advance, creating a mutual blockade.
+Since the Kings cannot be next to each other, each King prevents the other's advance, creating a mutual blockade.
 
 In this situation, the player not having to move is said to _have the opposition_.
 

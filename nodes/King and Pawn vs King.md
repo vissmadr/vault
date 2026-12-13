@@ -11,7 +11,7 @@ The system to win King and Pawn vs King in the endgame.
 
 The idea is to use the King to escort the Pawn promotion, winning by a [[King and Queen Checkmate]] afterwards.
 
-**Opposition**: See [[Opposition (Chess)]]
+**Opposition**: See [[Opposition]]
 
 **Key Squares**: Refers to the 3 perpendicular squares that are one square in front of your Pawn.
 

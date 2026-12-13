@@ -1,0 +1,11 @@
+---
+context:
+  - "[[Chess]]"
+---
+
+# Triangulation
+
+#empty
+
+---
+

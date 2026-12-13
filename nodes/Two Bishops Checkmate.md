@@ -25,7 +25,7 @@ fen: 8/8/3k4/8/3BB3/8/4K3/8 w - - 0 1
 
 ## Push the King
 
-Use the King to push with [[Opposition (Chess)|Opposition]] from the side.
+Use the King to push with [[Opposition]] from the side.
 
 Once there is enough space, use the Bishops to close the cone one step deeper. Generally start with the Bishop that is further away from your King.
 

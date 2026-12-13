@@ -5,7 +5,7 @@ context:
   - "[[Chess Phases]]"
 ---
 
-# Opening (Chess Phase)
+# Opening
 
 The initial stage of a chess game.
 

@@ -21,7 +21,7 @@ In this situation, the player not having to move is said to _have the opposition
 
 The player that has the opposition can force the other player out of important squares by [[Zugzwang]].
 
-**Application**: Opposition is a fundamental concept for the [[Endgame (Chess Phase)|Endgame]], where it can be applied to win a game, or force a [[Draw (Chess)|draw]].
+**Application**: Opposition is a fundamental concept for the [[Endgame]], where it can be applied to win a game, or force a [[Draw (Chess)|draw]].
 
 ## Types
 

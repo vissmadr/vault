@@ -1,11 +1,11 @@
 ---
 context:
-  - "[[Endgame (Chess Phase)]]"
+  - "[[Endgame]]"
 ---
 
 # Philidor Position
 
-Fundamental [[Endgame (Chess Phase)|Endgame]] system that forces a [[Draw (Chess)|Draw]] for the defending side.
+Fundamental [[Endgame]] system that forces a [[Draw (Chess)|Draw]] for the defending side.
 
 Involves a King and Rook vs King, Rook and Pawn scenario.
 

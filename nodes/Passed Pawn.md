@@ -9,7 +9,7 @@ Pawn with no opposing pawns blocking its path to promotion.
 
 ---
 
-**Endgame Key**: The potential for promotion make passed pawns a key asset in the [[Endgame (Chess Phase)|Endgame]].
+**Endgame Key**: The potential for promotion make passed pawns a key asset in the [[Endgame]].
 
 **Promotion Threat**: The threat of promotion can sometimes be as strong as the promotion itself, as the opponent may be forced to address it.
 

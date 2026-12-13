@@ -1,12 +1,12 @@
 ---
 aliases:
 context:
-  - "[[Endgame (Chess Phase)]]"
+  - "[[Endgame]]"
 ---
 
 # Queen vs Seventh Rank Pawn
 
-Fundamental [[Endgame (Chess Phase)|Endgame]] system that forces a win for the attacking side.
+Fundamental [[Endgame]] system that forces a win for the attacking side.
 
 Involves a King and Queen vs King and Pawn on the seventh rank.
 

@@ -5,7 +5,7 @@ context:
   - "[[Chess Phases]]"
 ---
 
-# Middlegame (Chess Phase)
+# Middlegame
 
 The middle phase of a chess game.
 

@@ -5,7 +5,7 @@ context:
   - "[[Chess Phases]]"
 ---
 
-# Endgame (Chess Phase)
+# Endgame
 
 The final phase of a chess game.
 

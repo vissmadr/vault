@@ -1,6 +1,6 @@
 ---
 context:
-  - "[[Endgame (Chess Phase)]]"
+  - "[[Endgame]]"
 ---
 
 # King and Pawn vs King

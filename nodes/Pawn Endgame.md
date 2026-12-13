@@ -1,6 +1,6 @@
 ---
 context:
-  - "[[Endgame (Chess Phase)]]"
+  - "[[Endgame]]"
 ---
 
 # Pawn Endgame

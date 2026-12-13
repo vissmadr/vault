@@ -1,6 +1,6 @@
 ---
 context:
-  - "[[Opening (Chess Phase)]]"
+  - "[[Opening]]"
 ---
 
 # Chess Opening Principles

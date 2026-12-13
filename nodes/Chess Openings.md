@@ -1,7 +1,7 @@
 ---
 context:
   - "[[Chess]]"
-  - "[[Opening (Chess Phase)]]"
+  - "[[Opening]]"
 ---
 
 # Chess Openings

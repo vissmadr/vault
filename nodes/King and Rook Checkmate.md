@@ -5,7 +5,7 @@ context:
 
 # King and Rook Checkmate
 
-Fundamental [[Checkmate Pattern]] done by a King and Rook.
+Fundamental checkmate pattern done by a King and Rook.
 
 ---
 

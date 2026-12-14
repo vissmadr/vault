@@ -5,7 +5,7 @@ context:
 
 # Boden's Checkmate
 
-[[Checkmate Pattern]] where two Bishops attack along crossing diagonals.
+Checkmate pattern where two Bishops attack along crossing diagonals.
 
 One Bishop gives check, the other covers escape squares, and the enemy King's own pieces block the remaining exits.
 

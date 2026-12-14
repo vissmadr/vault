@@ -5,7 +5,7 @@ context:
 
 # Arabian Checkmate
 
-[[Checkmate Pattern]] where a Rook gives check, while a Knight protects it and covers one remaining escape square.
+Checkmate pattern where a Rook gives check, while a Knight protects it and covers one remaining escape square.
 
 Usually happens in a corner.
 

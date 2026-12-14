@@ -5,7 +5,7 @@ context:
 
 # Ladder Checkmate
 
-Common [[Checkmate Pattern]] where two major pieces work together to push the enemy King into the edge of the board.
+Common checkmate pattern where two major pieces work together to push the enemy King into the edge of the board.
 
 ---
 

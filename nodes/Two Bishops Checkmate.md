@@ -5,7 +5,7 @@ context:
 
 # Two Bishops Checkmate
 
-Rare but fundamental [[Checkmate Pattern]] done by a King and two Bishops.
+Rare but fundamental checkmate pattern done by a King and two Bishops.
 
 ---
 

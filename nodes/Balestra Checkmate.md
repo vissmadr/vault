@@ -5,7 +5,7 @@ context:
 
 # Balestra Checkmate
 
-[[Checkmate Pattern]] where a Bishop gives check, and a Queen covers the King's escape squares.
+Checkmate pattern where a Bishop gives check, and a Queen covers the King's escape squares.
 
 The Queen is typically a Knight's move away from the King.
 

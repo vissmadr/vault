@@ -5,7 +5,7 @@ context:
 
 # King and Queen Checkmate
 
-Fundamental [[Checkmate Pattern]] done by a King and Queen.
+Fundamental checkmate pattern done by a King and Queen.
 
 ---
 

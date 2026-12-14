@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nodes/Opposition.md",
+                "file": "nodes/Anastasia's Checkmate.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Opposition"
+              "title": "Anastasia's Checkmate"
             }
           }
         ]
@@ -154,6 +154,8 @@
   },
   "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
+    "nodes/Anastasia's Checkmate.md~",
+    "nodes/Checkmate Pattern.md",
     "nodes/Vim Motions.md",
     "nodes/Two Bishops Checkmate.md~",
     "nodes/Smothered Checkmate.md",
@@ -161,7 +163,6 @@
     "nodes/Back-Rank Checkmate.md",
     "nodes/King and Queen Checkmate.md",
     "nodes/King and Queen Checkmate.md~",
-    "nodes/Checkmate Pattern.md",
     "nodes/King and Rook Checkmate.md",
     "nodes/King and Rook Checkmate.md~",
     "nodes/Chess Progress.md~",
@@ -189,7 +190,6 @@
     "nodes/Chess Openings.md",
     "nodes/Pirc Defense - Austrian.md",
     "nodes/Pirc Defense - 150.md",
-    "nodes/Pirc Defense - Delayed 150 Attack.md",
     "Untitled.canvas",
     "las.png",
     "Argus.canvas",

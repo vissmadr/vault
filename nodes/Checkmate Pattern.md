@@ -15,10 +15,11 @@ Lone King patterns:
 
 - [[King and Rook Checkmate]]
 - [[King and Queen Checkmate]]
+- [[Two Bishops Checkmate]]
 
 Common patterns:
 
-- [[Back-Rank Checkmate]]
 - [[Ladder Checkmate]]
+- [[Back-Rank Checkmate]]
 - [[Smothered Checkmate]]
-- [[Two Bishops Checkmate]]
+- [[Anastasia's Checkmate]]

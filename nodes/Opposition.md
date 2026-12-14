@@ -9,6 +9,8 @@ context:
 
 Two Kings blocking each other on the same file or rank.
 
+When there's an odd number of squares between the Kings.
+
 ---
 
 ```chesser
@@ -21,11 +23,11 @@ In this situation, the player not having to move is said to _have the opposition
 
 The player that has the opposition can force the other player out of important squares by [[Zugzwang]].
 
-**Application**: Opposition is a fundamental concept for the [[Endgame]], where it can be applied to win a game, or force a [[Draw|draw]].
+This is a fundamental concept for the [[Endgame]], and especially [[Pawn Endgame]] scenarios, where opposition can be applied to force a win or draw.
 
 ## Types
 
-**Direct Opposition**: When the Kings are on the same rank or file and are separated by one square. The term 'opposition' normally refers to direct opposition.
+**Direct Opposition**: When the Kings are on the same rank or file and are separated by one square. Opposition normally refers to direct opposition.
 
 **Distant Opposition**: When the Kings are separated by more than one square on the same rank or file. Same rules apply with an **odd** number of squares between them.
 

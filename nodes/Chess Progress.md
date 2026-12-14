@@ -22,7 +22,7 @@ Personal chess progress.
 . Better structure for endgame stuff.
 [ ] Two Bishop checkmate.
 [ ] Shouldering.
-[ ] Triangulation.
+[k] Triangulation.
 
 ## Process
 
@@ -39,7 +39,7 @@ Personal chess progress.
 | 2026-12-10 | 79      | 1735   | 9     | 969    | Opening                   |
 | 2026-12-11 | 98+70   | 1663   | 4     | 983    | Pawn Endgames, Checkmates |
 | 2026-12-12 |         |        | 9     | 1008   | Pawn Endgames             |
-| 2026-12-13 | +50     |        |       |        |                           |
+| 2026-12-13 | +50     |        |       |        | Triangulation             |
 | 2026-12-14 |         |        |       |        |                           |
 | 2026-12-15 |         |        |       |        |                           |
 | 2026-12-16 |         |        |       |        |                           |

@@ -23,3 +23,4 @@ Common patterns:
 - [[Back-Rank Checkmate]]
 - [[Smothered Checkmate]]
 - [[Anastasia's Checkmate]]
+- [[Boden's Checkmate]]

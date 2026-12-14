@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nodes/Arabian Checkmate.md",
+                "file": "nodes/Corner Checkmate.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Arabian Checkmate"
+              "title": "Corner Checkmate"
             }
           }
         ]
@@ -154,6 +154,10 @@
   },
   "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
+    "nodes/Checkmate Pattern.md~",
+    "nodes/Arabian Checkmate.md",
+    "nodes/Corner Checkmate.md",
+    "nodes/Corner Checkmate.md~",
     "nodes/Arabian Checkmate.md~",
     "nodes/Balestra Checkmate.md~",
     "nodes/Boden's Checkmate.md~",
@@ -169,10 +173,7 @@
     "nodes/King and Rook Checkmate.md",
     "nodes/King and Rook Checkmate.md~",
     "nodes/Chess Progress.md~",
-    "nodes/Chess Openings.md~",
     "nodes/Reacting to E-Pawn Rush.md",
-    "nodes/Queen's Gambit Declined.md~",
-    "nodes/Queen's Gambit Accepted.md~",
     "nodes/Pirc Defense - Classical.md",
     "nodes/Pirc Defense Against The E-Pawn.md",
     "nodes/Pirc Defense - Byrne Variation.md",
@@ -188,8 +189,6 @@
     "nodes/King's Indian Attack.md",
     "nodes/King's Indian Defense.md",
     "nodes/Chess Openings.md",
-    "nodes/Pirc Defense - Austrian.md",
-    "nodes/Pirc Defense - 150.md",
     "Untitled.canvas",
     "las.png",
     "Argus.canvas",

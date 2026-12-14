@@ -25,7 +25,8 @@ Very common patterns:
 
 Other named patterns:
 
-- [[Anastasia's Checkmate]]
+- [[Corner Checkmate]]
+- [[Arabian Checkmate]]
 - [[Boden's Checkmate]]
 - [[Balestra Checkmate]]
-- [[Arabian Checkmate]]
+- [[Anastasia's Checkmate]]

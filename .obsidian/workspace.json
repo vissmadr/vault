@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nodes/Balestra Checkmate.md",
+                "file": "nodes/Arabian Checkmate.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Balestra Checkmate"
+              "title": "Arabian Checkmate"
             }
           }
         ]
@@ -154,6 +154,7 @@
   },
   "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
+    "nodes/Arabian Checkmate.md~",
     "nodes/Balestra Checkmate.md~",
     "nodes/Boden's Checkmate.md~",
     "nodes/Anastasia's Checkmate.md~",
@@ -172,7 +173,6 @@
     "nodes/Reacting to E-Pawn Rush.md",
     "nodes/Queen's Gambit Declined.md~",
     "nodes/Queen's Gambit Accepted.md~",
-    "nodes/Queen's Gambit.md~",
     "nodes/Pirc Defense - Classical.md",
     "nodes/Pirc Defense Against The E-Pawn.md",
     "nodes/Pirc Defense - Byrne Variation.md",

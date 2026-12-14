@@ -17,11 +17,15 @@ Lone King patterns:
 - [[King and Queen Checkmate]]
 - [[Two Bishops Checkmate]]
 
-Common patterns:
+Very common patterns:
 
 - [[Ladder Checkmate]]
 - [[Back-Rank Checkmate]]
 - [[Smothered Checkmate]]
+
+Other named patterns:
+
 - [[Anastasia's Checkmate]]
 - [[Boden's Checkmate]]
 - [[Balestra Checkmate]]
+- [[Arabian Checkmate]]

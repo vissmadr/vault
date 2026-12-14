@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nodes/Two Bishops Checkmate.md",
+                "file": "nodes/Opposition.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Two Bishops Checkmate"
+              "title": "Opposition"
             }
           }
         ]
@@ -154,6 +154,7 @@
   },
   "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
+    "nodes/Vim Motions.md",
     "nodes/Two Bishops Checkmate.md~",
     "nodes/Smothered Checkmate.md",
     "nodes/Ladder Checkmate.md",
@@ -174,7 +175,6 @@
     "nodes/Pirc Defense Against The E-Pawn.md",
     "nodes/Pirc Defense - Classical.md~",
     "nodes/Pirc Defense - Byrne Variation.md",
-    "nodes/Pirc Defense - Byrne Variation.md~",
     "nodes/Pirc Defense - Austrian Attack.md",
     "nodes/Pirc Defense - 150 Attack.md",
     "nodes/Queen's Gambit Declined.md",

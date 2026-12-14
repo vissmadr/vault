@@ -24,3 +24,4 @@ Common patterns:
 - [[Smothered Checkmate]]
 - [[Anastasia's Checkmate]]
 - [[Boden's Checkmate]]
+- [[Balestra Checkmate]]

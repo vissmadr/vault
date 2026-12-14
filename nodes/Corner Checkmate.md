@@ -10,3 +10,5 @@ context:
 ```chesser
 fen: 7k/5N1p/8/8/8/8/8/6RK b - - 0 1
 ```
+
+Very similar to [[Morphy's Checkmate]].

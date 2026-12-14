@@ -26,6 +26,7 @@ Very common patterns:
 Other named patterns:
 
 - [[Corner Checkmate]]
+- [[Morphy's Checkmate]]
 - [[Arabian Checkmate]]
 - [[Boden's Checkmate]]
 - [[Balestra Checkmate]]

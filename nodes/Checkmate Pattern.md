@@ -25,9 +25,13 @@ Very common patterns:
 
 Other named patterns:
 
+- [[Epaulette Checkmate]]
+- [[Pillsbury's Checkmate]]
+- [[Anastasia's Checkmate]]
+- [[Damiano's Checkmate]]
+- [[Lolli's Checkmate]]
 - [[Corner Checkmate]]
 - [[Morphy's Checkmate]]
 - [[Arabian Checkmate]]
 - [[Boden's Checkmate]]
 - [[Balestra Checkmate]]
-- [[Anastasia's Checkmate]]

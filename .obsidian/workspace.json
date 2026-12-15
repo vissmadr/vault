@@ -11,14 +11,10 @@
             "id": "d786bd6c7d8edb1e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "nodes/Pillsbury's Checkmate.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Pillsbury's Checkmate"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -154,6 +150,7 @@
   },
   "active": "d786bd6c7d8edb1e",
   "lastOpenFiles": [
+    "nodes/Pillsbury's Checkmate.md",
     "nodes/Checkmate Pattern.md~",
     "nodes/Epaulette Checkmate.md",
     "nodes/Epaulette Checkmate.md~",
@@ -164,7 +161,6 @@
     "nodes/Chess Progress.md~",
     "nodes/Damiano's Checkmate.md~",
     "nodes/Lolli's Checkmate.md~",
-    "nodes/Pillsbury's Checkmate.md",
     "nodes/Pillsbury's Checkmate.md~",
     "nodes/Corner Checkmate.md",
     "nodes/Corner Checkmate.md~",

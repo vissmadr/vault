@@ -43,7 +43,7 @@ Personal chess progress.
 | 2026-12-12 | 103     | 1664   | 9     | 1008   | Pawn Endgame        | Pawn Endgames      |
 | 2026-12-13 | 29+80   |        |       |        | Pawn Endgame        | Triangulation      |
 | 2026-12-14 | 0+83    | 1664   | 6     | 1034   | Checkmate Patterns  | Checkmate Patterns |
-| 2026-12-15 |         |        |       |        |                     |                    |
+| 2026-12-15 | +40     |        |       |        |                     |                    |
 | 2026-12-16 |         |        |       |        |                     |                    |
 | 2026-12-17 |         |        |       |        |                     |                    |
 | 2026-12-18 |         |        |       |        |                     |                    |

@@ -17,6 +17,7 @@ Personal chess progress.
 
 **Endgame**: Study and practice endgame positions.
 
+Vault:
 [ ] Study Lucena position.
 [ ] Study Philidor position.
 [ ] Write many chess endgames in vault.
@@ -24,7 +25,8 @@ Personal chess progress.
 . Better structure for endgame stuff.
 [ ] Two Bishop checkmate.
 [ ] Shouldering.
-[k] Triangulation.
+
+**Not Blundering**: Focus on not blundering and you will win weirdly much more.
 
 ## Process
 
@@ -43,7 +45,7 @@ Personal chess progress.
 | 2026-12-12 | 103     | 1664   | 9     | 1008   | Pawn Endgame        | Pawn Endgames      |
 | 2026-12-13 | 29+80   |        |       |        | Pawn Endgame        | Triangulation      |
 | 2026-12-14 | 0+83    | 1664   | 6     | 1034   | Checkmate Patterns  | Checkmate Patterns |
-| 2026-12-15 | +40     |        |       |        |                     |                    |
+| 2026-12-15 | +55     |        |       |        |                     |                    |
 | 2026-12-16 |         |        |       |        |                     |                    |
 | 2026-12-17 |         |        |       |        |                     |                    |
 | 2026-12-18 |         |        |       |        |                     |                    |

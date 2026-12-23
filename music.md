@@ -324,6 +324,8 @@ george thorogood - bad to the bone
 adam - zhurek (isko alvarez remix)
 teddy swims - the door
 teddy swims - lose control
+selena gomez - the heart wants what it wants
+selena gomez - good for you
 billie eilish - birds of a feather
 adele - set fire to the rain
 adele - rolling in the deep

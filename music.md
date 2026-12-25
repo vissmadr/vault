@@ -48,6 +48,8 @@ run through the jungle (LeSale's Satanic Edit)
 # Alice in Chains
 # Soen
 # Joe Satriani
+Made of Tears
+Crushing Days
 # Testament
 # Deftones
 tempest

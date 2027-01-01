@@ -8,16 +8,19 @@ Bukhu Ganburged - Mother and Father
 Ingeborg Ruud - The Greatest
 Ingeborg Ruud - Sign of the Times
 Ingeborg Ruud & Natalie Beisland - Young And Beautiful
-Marlen Tjøsvoll - Bang bang
-Jaz Ellington - The A Team & Ordinary People
 Judah Kelly - Tennessee Whiskey
-Sussu Erkinheimo - It Hurts to Say Goodbye
+Marlen Tjøsvoll - Bang bang
+Herman Lie - Wicked Game
+Jaz Ellington - The A Team
 Lavrans Svendsen - Stay
+Sussu Erkinheimo - It Hurts to Say Goodbye
 Sam Tucker - Reckoning Song
 Eline Roa Gran - Jealousy, jealousy
+Mikael Johanses - Where's My Love
 Jonathan Roy - Keeping Me Alive
 Nico Santos - Play With Fire
 Igit – Fever
+Kira Dalan Eriksen - Love on the Brain
 Andreas Kümmert - Rocketman
 Jason Jones - Pillowtalk
 Bella Taylor Smith - Ave Maria
